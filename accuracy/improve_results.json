@@ -1,0 +1,74 @@
+{
+  "HAR | int8_exact": [
+    93.93,
+    93.82
+  ],
+  "HAR | sm_tensor | aiesam_qk": [
+    94.06,
+    93.96
+  ],
+  "HAR | sm_tensor | aiesam_all": [
+    89.99,
+    89.81
+  ],
+  "HAR | sm_row | aiesam_qk": [
+    93.69,
+    93.57
+  ],
+  "HAR | sm_row | aiesam_all": [
+    93.72,
+    93.62
+  ],
+  "HAR | sm_clip | aiesam_qk": [
+    93.62,
+    93.5
+  ],
+  "HAR | sm_clip | aiesam_all": [
+    93.76,
+    93.65
+  ],
+  "HAR | offset | aiesam_qk": [
+    93.82,
+    93.71
+  ],
+  "HAR | offset | aiesam_all": [
+    92.87,
+    92.86
+  ],
+  "ECG | int8_exact": [
+    98.61462833308507,
+    72.7309711880778
+  ],
+  "ECG | sm_tensor | aiesam_qk": [
+    97.90456328516808,
+    69.12921074581074
+  ],
+  "ECG | sm_tensor | aiesam_all": [
+    89.4681960375391,
+    18.888277380297193
+  ],
+  "ECG | sm_row | aiesam_qk": [
+    98.56497343462932,
+    72.53903770298183
+  ],
+  "ECG | sm_row | aiesam_all": [
+    97.81518446794776,
+    66.37730738545274
+  ],
+  "ECG | sm_clip | aiesam_qk": [
+    98.57986990416605,
+    72.68361179625362
+  ],
+  "ECG | sm_clip | aiesam_all": [
+    97.83504642733006,
+    67.25972906928695
+  ],
+  "ECG | offset | aiesam_qk": [
+    98.36138835096082,
+    71.35207822278305
+  ],
+  "ECG | offset | aiesam_all": [
+    94.5230647003327,
+    50.56222505903554
+  ]
+}

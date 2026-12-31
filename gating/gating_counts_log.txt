@@ -1,0 +1,4 @@
+HAR {'offset': {'pairs': 109015424, 'gated_pairs': 2931876, 'gated_pct': 2.6894139310048457}, 'sm_row': {'pairs': 109015424, 'gated_pairs': 49384650, 'gated_pct': 45.300608104776074}}
+ECG {'offset': {'pairs': 1879210368, 'gated_pairs': 62057069, 'gated_pct': 3.30229494561835}, 'sm_row': {'pairs': 1879210368, 'gated_pairs': 857381185, 'gated_pct': 45.62454526645098}}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+BoT (2,000 images) {'offset': {'pairs': 104857600000, 'gated_pairs': 511636399, 'gated_pct': 0.48793449306488035}, 'sm_row': {'pairs': 104857600000, 'gated_pairs': 70635597757, 'gated_pct': 67.36335540485382}}

@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+fp32 {'top1': 67.29, 'top5': 87.61, 'images': 10000} 150s
+int8 {'top1': 67.13, 'top5': 87.28, 'images': 10000} 150s
+aiesam {'top1': 9.26, 'top5': 20.56, 'images': 10000, 'gated_pct': 97.01652398296238} 177s

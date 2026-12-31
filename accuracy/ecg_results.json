@@ -1,0 +1,50 @@
+{
+  "intra": {
+    "train_beats": 80555,
+    "test_beats": 20139,
+    "fp32": {
+      "acc": 98.45,
+      "macro_f1": 72.1
+    },
+    "int8_all": {
+      "acc": 98.47,
+      "macro_f1": 72.2
+    },
+    "aiesam_qk": {
+      "acc": 97.8,
+      "macro_f1": 69.84
+    },
+    "aiesam_mhsa": {
+      "acc": 94.55,
+      "macro_f1": 46.5
+    },
+    "aiesam_all_matmuls": {
+      "acc": 94.35,
+      "macro_f1": 40.49
+    }
+  },
+  "inter": {
+    "train_beats": 51002,
+    "test_beats": 49692,
+    "fp32": {
+      "acc": 64.04,
+      "macro_f1": 27.12
+    },
+    "int8_all": {
+      "acc": 63.68,
+      "macro_f1": 27.06
+    },
+    "aiesam_qk": {
+      "acc": 69.77,
+      "macro_f1": 28.02
+    },
+    "aiesam_mhsa": {
+      "acc": 67.06,
+      "macro_f1": 26.78
+    },
+    "aiesam_all_matmuls": {
+      "acc": 76.42,
+      "macro_f1": 28.78
+    }
+  }
+}

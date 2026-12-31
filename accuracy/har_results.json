@@ -1,0 +1,24 @@
+{
+  "train_windows": 7352,
+  "test_windows": 2947,
+  "fp32": {
+    "acc": 93.93,
+    "macro_f1": 93.81
+  },
+  "int8_all": {
+    "acc": 93.93,
+    "macro_f1": 93.81
+  },
+  "aiesam_qk": {
+    "acc": 93.93,
+    "macro_f1": 93.83
+  },
+  "aiesam_mhsa": {
+    "acc": 91.31,
+    "macro_f1": 91.3
+  },
+  "aiesam_all_matmuls": {
+    "acc": 92.03,
+    "macro_f1": 91.96
+  }
+}
