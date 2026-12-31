@@ -1,5 +1,7 @@
 # AIESAM: DSP-free systolic array with importance-gated approximate arithmetic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25825242.svg)](https://doi.org/10.5281/zenodo.25825242)
+
 Supporting material for the letter *"AIESAM: A DSP-Free Systolic Array with Importance-Gated Approximate Arithmetic for Self-Attention Acceleration"* (paper/AIESAM_IEEE_letter_v4.pdf).
 
 Target: Xilinx Zynq UltraScale+ XCZU7EV, Vivado 2025.2, 320 MHz, out-of-context.
@@ -47,4 +49,4 @@ Accuracy loss with AIESAM computing Q·Kᵀ (offset encoding): BoT/ImageNetV2 �
 Paths inside scripts may need editing for your Vivado install.
 
 ## Citation
-If you use this material, please cite the letter (details to be added on publication).
+Software DOI: https://doi.org/10.5281/zenodo.25825242. Please also cite the letter (details to be added on publication).
